@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+table{
+    margin: 50px auto;
+    width: 50%;
+    border-collapse: collapse;  
+    height: fit-content;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+td, th {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+th{
+    background-color: lightblue;
+    color: white;
+}
+.update {
+    background-color: blue;
+    color: white;
+}
+.delete{
+    background-color:blue;
+    color: white;
+}
